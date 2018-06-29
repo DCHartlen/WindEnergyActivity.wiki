@@ -2,3 +2,6 @@ This part of the wiki details is broken into two subsections. First, the require
 
 The parts and instructions detailed here are based on the creator's ideas and experiences. Feel free to modify these instructions to suit your needs better. 
 
+[Turbine and drive shaft assembly](https://github.com/DCHartlen/WindEnergyProject/wiki/Turbine-Assembly)
+
+
