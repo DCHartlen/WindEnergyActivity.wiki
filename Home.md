@@ -1,3 +1,4 @@
+# Small Scale Wind Energy Activity
 ![Turbine CAD Rendering](https://github.com/DCHartlen/WindEnergyProject/blob/master/ReadmeImages/WindTurbineMockup.png)
 ## Overview
 This project was developed to introduce students to the engineering behind wind energy. Specifically, it is intended that this activity involve the students designing and building a blade and hub assembly. A completed turbine assembly, minus the blades, would be used as a test stand onto which students would be able to compete to see who's blades generate the greatest amount of voltage. 
