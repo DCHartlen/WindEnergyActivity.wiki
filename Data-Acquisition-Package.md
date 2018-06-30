@@ -1,6 +1,6 @@
 Data Acquisition and plotting for this activity is accomplished using a graphical user interface (GUI) developed in Python. Source code for this package is found in the main repository under ["PythonPlotting"](https://github.com/DCHartlen/WindEnergyActivity/tree/master/PythonPlotting). The entry point to this set of files is "AcquisitionScript.py". A single-file executable of these scripts, which run without needing to install Python and the required packages is available for download in the [releases section](https://github.com/DCHartlen/WindEnergyActivity/releases) of this repository.
 
-![GUI Screenshot](https://github.com/DCHartlen/WindEnergyActivity/blob/master/ReadmeImages/GUIScreenshot.png)
+![GUI Screenshot](https://github.com/DCHartlen/WindEnergyActivity/blob/master/ReadmeImages/GUIScreenshot.PNG)
 
 ## Operation
 
