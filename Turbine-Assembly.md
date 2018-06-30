@@ -21,9 +21,11 @@ Cut the PVC pipe into the pieces detailed in the cut list below.
 
 Following the diagram below, assemble the pieces and fittings. PVC pipe is a bit like industrial lego, so this should be rather straightforward. Glue can be used, but often the pipe and fittings have a tight enough fit that glue isn't needed. Should glue be needed, two-part epoxy or cyanoacrylate glue can be used. Specialized PVC plumbing glue is not required as these connections are not water-tight. 
 
-picture
+[Turbine Assembly Guide](https://github.com/DCHartlen/WindEnergyProject/blob/master/ImagesforReadmeWiki/TurbineAssemblyGuide.png)
 
-After assembly (or before) the ends of item #5 (the nacelle extensions) should be slit vertical and horizontally with a hacksaw (refer to image below). This allows the drive shaft to be secured in place in the next step. 
+After assembly (or before), the ends of item #5 (nacelle extensions) should be slit vertical and horizontally with a hacksaw (refer to image below). This allows the drive shaft to be secured in place in the next step. 
+
+[Nacelle slit detail](https://github.com/DCHartlen/WindEnergyProject/blob/master/ImagesforReadmeWiki/NacelleSlitsDetail.png)
 
 ## Drive Shaft
 
@@ -36,13 +38,13 @@ After assembly (or before) the ends of item #5 (the nacelle extensions) should b
 
 ### Build Instructions.
 
-Using the diagram below, construct the drive shaft. Double nuts should be tightened firmly against one another. This prevents them coming loose. Washers are optional as they can sometimes interfer with the ball bearings. The creator's version did not include washers. Nuts should be tightened reasonably tightly against the ball bearings, but not so much that the bearing's rolling is affected.
+Using the diagram below, construct the drive shaft. Double nuts should be tightened firmly against one another. This prevents them from coming loose. Washers are optional as they can sometimes interfere with the ball bearings. The creator's version did not include washers. Nuts should be tightened reasonably tightly against the ball bearings, but not so much that the bearing's rolling is affected.
 
-Photo
+[Drive Shaft Assembly Guide](https://github.com/DCHartlen/WindEnergyProject/blob/master/ImagesforReadmeWiki/DriveShaftAssemblyGuide.png)
 
-Insert the bearing into the nacelle of the turbine assembly, as shown below. The ball bearings should sit at the edges of the nacelles. Place the pipe clamp over the slit nacelle extensions and tighten to clamp the ball bearings in places. Alignment is critical for smooth running of the ball bearings. Incrementally tighted the forward and rear pipe clamp, making sure the shaft spins freely. If rolling resistance is noted, lossen either the either clamp and try again. This is a bit of an exercise in patiences. This is not precision engineering. 
+Insert the bearing into the nacelle of the turbine assembly, as shown below. The ball bearings should sit at the edges of the nacelles. Place the pipe clamp over the slit nacelle extensions and tighten to clamp the ball bearings in places. Alignment is critical for smooth running of the ball bearings. Incrementally tighten the forward and rear pipe clamp, making sure the shaft spins freely. If rolling resistance is encountered, loosen either clamp and try again. This is a bit of an exercise in patience. This is not precision engineering. 
 
-Photo
+[Drive Shaft Assembly Guide](https://github.com/DCHartlen/WindEnergyProject/blob/master/ImagesforReadmeWiki/DriveShaftInstall.png)
 
 ## Generator System
 
@@ -50,5 +52,5 @@ There is a significant amount of freedom for this section of the turbine. The go
 
 Unlike the previous sections, where materials are clearly defined, this section depends highly on what materials the builder may have on hand. As the creator had access to a 3D printer, he developed his power section with gears and a motor mount, as shown below. The STL files for the creator's gears and motor mount (as well as an example blade assembly) are provided in the repo. The motor used was a Tamiya type 260 DC hobby motor. With a 1:3 gear up and a reasonably powered fan, the motor creates about 0.3V using the blade assembly provided in this repo.
 
-Photo
+[Generator Detail](https://github.com/DCHartlen/WindEnergyProject/blob/master/ImagesforReadmeWiki/GeneratorAssemblyDetail.png)
 
